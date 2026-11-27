@@ -1,0 +1,6 @@
+{
+  "name": "部門零件領用與庫存管理系統",
+  "description": "企業級部門零件領用申請、審核、庫存追蹤與AI智慧補貨建議系統",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
